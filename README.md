@@ -8,7 +8,8 @@
 [![Framework](https://img.shields.io/badge/Framework-ReLSPosed%20%7C%20LSPosed%20%2B%20Magisk-success)](#requirements--compatibility)
 
 > [!WARNING]
-> **Experimental Community Port — Read Before Using!**
+> **Experimental & AI-Made Community Port — Read Before Using!**
+> - **Made with AI:** Full transparency — this port was built using **Antigravity** with **Gemini Neon**.
 > - **Ported from [`teteonauta/TabS10FE-LiveBlur`](https://github.com/teteonauta/TabS10FE-LiveBlur):** Adapted specifically from One UI 9 (Tab S10 FE) to **One UI 7 / Android 15** on the **Galaxy Tab S9 FE (`SM-X510`, Exynos 1380)**.
 > - **Tested Environment:** Galaxy Tab S9 FE Wi-Fi (`SM-X510`, One UI 7.0 / Android 15) rooted with **Magisk**, **ReLSPosed**, and **YetAnotherBootloopProtector**.
 > - **Use at your own risk:** Always keep a bootloop protector (such as `YetAnotherBootloopProtector`) installed when modifying `SystemUI` or `System Framework`.

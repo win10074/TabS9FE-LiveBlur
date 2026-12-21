@@ -49,6 +49,30 @@ Entry point: `com.tabs9fe.liveblur.LiveBlurHook` ([`xposed_init`](app/src/main/a
 
 ---
 
+## Screenshots
+
+| Quick Panel (Wallpaper) | Quick Panel over Play Store |
+| :---: | :---: |
+| ![Quick Panel over Wallpaper](photos/quick-panel-wallpaper.jpg) | ![Quick Panel over Play Store](photos/quick-panel-white-app.jpg) |
+
+| Notification Panel & Live Timer | Lockscreen Widgets & Now Bar |
+| :---: | :---: |
+| ![Notification Panel & Live Timer](photos/notifications-live.jpg) | ![Lockscreen Widgets & Now Bar](photos/lockscreen-widgets-nowbar.jpg) |
+
+| Home Screen Clock & Weather Widgets | App Drawer Live Blur |
+| :---: | :---: |
+| ![Home Screen Clock & Weather Widgets](photos/homescreen-clock-weather-blur.jpg) | ![App Drawer Live Blur](photos/app-drawer-blur.jpg) |
+
+| Recents Overview Live Blur | Floating Taskbar Live Blur |
+| :---: | :---: |
+| ![Recents Overview Live Blur](photos/recents-blur.jpg) | ![Floating Taskbar Live Blur](photos/floating-taskbar-blur.jpg) |
+
+| Volume Slider Live Blur | Samsung Browser Popup Menu |
+| :---: | :---: |
+| ![Volume Slider Live Blur](photos/volume-slider-blur.jpg) | ![Samsung Browser Popup Menu](photos/samsung-browser-menu-blur.jpg) |
+
+---
+
 ## 2. Requirements & Compatibility
 
 | Requirement | Details |

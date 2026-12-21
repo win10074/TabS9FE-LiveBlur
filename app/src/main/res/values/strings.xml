@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TabS9FE LiveBlur</string>
+    <string name="xposed_description">Enables native One UI 7 Live Blur, HighEnd animations, and frosted glass on Galaxy Tab S9 FE (SM-X510/X516B).</string>
+</resources>
